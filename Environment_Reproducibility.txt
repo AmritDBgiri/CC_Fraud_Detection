@@ -1,0 +1,19 @@
+Recorded for the verification run in this workspace:
+Python 3.13.5
+numpy 2.3.5
+pandas 2.2.3
+scikit-learn 1.8.0
+joblib 1.5.3
+xgboost 3.1.3
+imbalanced-learn 0.14.1
+
+The shipped Random Forest model was re-trained from the submitted dataset
+using the exact notebook split, scaling, Random Forest parameters, and
+validation-threshold grid. Metrics exactly match the submitted notebook.
+
+Streamlit was NOT installed in the verification runtime, so the graphical UI
+was syntax-checked but not launched here. The CLI demonstration was executed
+and its predictions were verified against held-out labels.
+
+Use requirements.txt in your own environment. If model loading warns about
+scikit-learn mismatch, install scikit-learn==1.8.0 or retrain with src/train_demo.py.

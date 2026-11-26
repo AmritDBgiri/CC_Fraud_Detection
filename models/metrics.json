@@ -1,0 +1,27 @@
+{
+  "model": "RandomForestClassifier",
+  "n_estimators": 200,
+  "threshold": 0.48,
+  "precision": 0.9523809523809523,
+  "recall": 0.8108108108108109,
+  "f1": 0.8759124087591241,
+  "roc_auc": 0.9299685166314317,
+  "pr_auc": 0.8261527884149884,
+  "confusion_matrix": [
+    [
+      42645,
+      3
+    ],
+    [
+      14,
+      60
+    ]
+  ],
+  "split": {
+    "train": 199364,
+    "validation": 42721,
+    "test": 42722
+  },
+  "sklearn_version": "1.8.0",
+  "run_utc": "2026-11-26T10:41:19.904514+00:00"
+}
